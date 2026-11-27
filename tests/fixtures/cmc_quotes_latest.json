@@ -1,0 +1,73 @@
+{
+ "_note": "SYNTHETIC fixture in the documented CMC v2 quotes/latest shape. Not real CMC data.",
+ "status": {
+  "error_code": 0,
+  "error_message": null
+ },
+ "data": {
+  "BTC": [
+   {
+    "id": 1,
+    "name": "Bitcoin",
+    "symbol": "BTC",
+    "quote": {
+     "USD": {
+      "price": 59757.949199999995,
+      "volume_24h": 31000000000.0,
+      "market_cap": 1800000000000.0,
+      "percent_change_24h": -0.7,
+      "last_updated": "2026-11-27T20:30:00.000Z"
+     }
+    }
+   }
+  ],
+  "ETH": [
+   {
+    "id": 1027,
+    "name": "Ethereum",
+    "symbol": "ETH",
+    "quote": {
+     "USD": {
+      "price": 1664.2335600000001,
+      "volume_24h": 15000000000.0,
+      "market_cap": 360000000000.0,
+      "percent_change_24h": -0.8,
+      "last_updated": "2026-11-27T20:30:00.000Z"
+     }
+    }
+   }
+  ],
+  "SOL": [
+   {
+    "id": 5426,
+    "name": "Solana",
+    "symbol": "SOL",
+    "quote": {
+     "USD": {
+      "price": 71.6358208955224,
+      "volume_24h": 2900000000.0,
+      "market_cap": 40000000000.0,
+      "percent_change_24h": 1.8,
+      "last_updated": "2026-11-27T20:30:00.000Z"
+     }
+    }
+   }
+  ],
+  "DOGE": [
+   {
+    "id": 74,
+    "name": "Dogecoin",
+    "symbol": "DOGE",
+    "quote": {
+     "USD": {
+      "price": 0.11,
+      "volume_24h": 900000000.0,
+      "market_cap": 16000000000.0,
+      "percent_change_24h": 0.3,
+      "last_updated": "2026-11-27T20:30:00.000Z"
+     }
+    }
+   }
+  ]
+ }
+}
