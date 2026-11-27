@@ -1,7 +1,7 @@
 """Minimal MCP server over stdio (JSON-RPC 2.0, newline-delimited). No SDK needed.
 Tool: spot_vs_perp(symbols: list[str]) -> CMC spot vs Hyperliquid perp basis and funding."""
 import json, sys
-from . import core, cmc, __version__
+from . import core, cmc, x402, __version__
 
 TOOLS = [{"name": "spot_vs_perp",
           "description": "Compare CoinMarketCap spot price/market cap with Hyperliquid perp mark and funding for given symbols; returns basis in bps, funding per 8h, flags and a plain-English summary.",
@@ -24,6 +24,8 @@ def handle(msg, impl=core.spot_vs_perp):
             res = impl(syms); text = json.dumps(res, indent=1); err = False
         except cmc.MissingKey as e:
             text, err = str(e), True
+        except x402.DryRun as e:
+            text, err = "x402 dry-run, nothing signed or paid: " + json.dumps(e.plan), True
         except Exception as e:
             text, err = f"upstream error: {e}", True
         return {"jsonrpc": "2.0", "id": mid, "result": {"content": [{"type": "text", "text": text}], "isError": err}}

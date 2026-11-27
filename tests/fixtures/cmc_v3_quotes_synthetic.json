@@ -1,0 +1,61 @@
+{
+ "_note": "SYNTHETIC response in the documented v3 shape (data: array, quote: array). Not real CMC data.",
+ "status": {
+  "error_code": "0",
+  "error_message": null,
+  "credit_count": 1
+ },
+ "data": [
+  {
+   "id": 1,
+   "name": "Bitcoin",
+   "symbol": "BTC",
+   "slug": "bitcoin",
+   "quote": [
+    {
+     "id": 2781,
+     "symbol": "USD",
+     "price": 60000.0,
+     "volume_24h": 21000000000.0,
+     "market_cap": 1190000000000.0,
+     "percent_change_24h": -0.6,
+     "last_updated": "2026-11-27T22:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": 5426,
+   "name": "Solana",
+   "symbol": "SOL",
+   "slug": "solana",
+   "quote": [
+    {
+     "id": 2781,
+     "symbol": "USD",
+     "price": 71.64,
+     "volume_24h": 2000000000.0,
+     "market_cap": 34000000000.0,
+     "percent_change_24h": 1.8,
+     "last_updated": "2026-11-27T22:00:00.000Z"
+    }
+   ]
+  },
+  {
+   "id": 99999,
+   "name": "Solana Clone",
+   "symbol": "SOL",
+   "slug": "sol-clone",
+   "quote": [
+    {
+     "id": 2781,
+     "symbol": "USD",
+     "price": 0.01,
+     "volume_24h": 10.0,
+     "market_cap": 1000.0,
+     "percent_change_24h": 0.0,
+     "last_updated": "2026-11-27T22:00:00.000Z"
+    }
+   ]
+  }
+ ]
+}

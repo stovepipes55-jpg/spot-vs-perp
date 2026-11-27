@@ -1,6 +1,6 @@
 [project]
 name = "spot-vs-perp"
-version = "0.1.0"
+version = "0.2.0"
 description = "MCP tool: CoinMarketCap spot vs Hyperliquid perp basis and funding, explained for LLM agents"
 requires-python = ">=3.10"
 license = {text = "MIT"}
@@ -8,6 +8,7 @@ dependencies = []
 
 [project.optional-dependencies]
 test = ["pytest"]
+x402 = ["eth-account>=0.13"]   # only for live x402 signing on the box
 
 [project.scripts]
 spot-vs-perp = "spot_vs_perp.cli:main"

@@ -62,3 +62,11 @@ def test_cli_evidence_never_contains_key(tmp_path, monkeypatch):
     assert cli.main(["BTC", "SOL", "--evidence", str(tmp_path)]) == 0
     files = list(tmp_path.iterdir()); assert files
     for f in files: assert "test-key-not-real" not in f.read_text()
+
+def test_quote_age_reported_and_small_basis_called_noise():
+    spot = {"BTC": {"price": 100.0, "last_updated": "2026-11-27T22:44:00.000Z"}}
+    perps = {"BTC": {"mark": 100.03, "funding_8h": 0.0, "funding_1h": 0.0, "open_interest": 1.0}}
+    from datetime import datetime
+    now = datetime.fromisoformat("2026-11-27T22:45:30+00:00").timestamp()
+    row = core.join(spot, perps, now=now)[0]
+    assert row["cmc_quote_age_s"] == 90 and "within noise" in core.explain(row)
